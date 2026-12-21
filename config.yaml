@@ -1,0 +1,18 @@
+# SportsBot configuration reference.
+#
+# The live workflows read API keys from environment variables, never from
+# this file. This file only documents which variables exist so a new setup
+# knows what to provide. Set real values in your shell or a local .env file
+# (git-ignored) — never commit real keys.
+#
+#   FOOTBALL_DATA_API_KEY   football-data.org fixtures/results
+#   ODDS_API_KEY            The Odds API (football odds)
+#   MLB_ODDS_API_KEY        The Odds API (MLB odds)
+#
+# Historical football data (football-data.co.uk) and MLB results
+# (MLB Stats API) do not need keys.
+
+environment_variables:
+  - FOOTBALL_DATA_API_KEY
+  - ODDS_API_KEY
+  - MLB_ODDS_API_KEY
