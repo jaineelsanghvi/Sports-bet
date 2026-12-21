@@ -53,14 +53,14 @@ src/sportsbot/
 data/                  Raw and processed datasets
 models/                Saved MLB model files
 reports/               Model, backtest, and paper-trading results
-tests/                 Test package files
+tests/                 Automated tests (Elo ratings)
 ```
 
 ## Installation
 
 ```bash
-git clone <your-repository-url>
-cd real-sportsbot
+git clone https://github.com/jaineelsanghvi/Sports-bet.git
+cd Sports-bet
 
 python3 -m venv .venv
 source .venv/bin/activate
@@ -162,3 +162,17 @@ The reports also include walk-forward tests, market comparisons, threshold tests
 - API keys should be stored in environment variables and never committed to GitHub.
 - If you upload this project to GitHub, do not commit `.venv/`, `__pycache__/`, `.DS_Store`, or local IDE files.
 - Large datasets and saved model files may be better managed with Git LFS or excluded from the repository depending on your GitHub storage limits.
+
+
+## Tests
+
+```bash
+pip install pytest
+PYTHONPATH=src python -m pytest tests/ -q
+```
+
+## Configuration
+
+`config.yaml` documents the environment variables the live workflows read
+(API keys). Copy the names, set real values in your shell or a local `.env`
+file, and never commit real keys.
